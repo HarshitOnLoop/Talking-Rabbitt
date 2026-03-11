@@ -1,0 +1,11 @@
+Date,Region,Product_Category,Sales_Rep,Revenue,Units_Sold,Margin_Percentage
+2026-01-01,North America,Software,Alice,15000,50,0.65
+2026-01-02,Europe,Hardware,Bob,8500,20,0.45
+2026-01-03,North America,Services,Charlie,5000,10,0.55
+2026-01-04,Asia,Software,Diana,21000,75,0.70
+2026-01-05,Europe,Software,Eve,12000,45,0.60
+2026-01-06,North America,Hardware,Alice,9000,30,0.40
+2026-01-07,Asia,Services,Diana,6500,15,0.50
+2026-01-08,Europe,Services,Bob,4500,10,0.50
+2026-01-09,Asia,Hardware,Charlie,17500,40,0.42
+2026-01-10,North America,Software,Alice,22000,80,0.68
